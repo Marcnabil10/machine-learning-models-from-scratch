@@ -2,7 +2,7 @@
 
 A hands-on supervised machine-learning project covering regression and classification. Core algorithms are implemented with **NumPy**, then selected results are validated against **scikit-learn**.
 
-The work is presented in a Jupyter Notebook with experiments, numerical checks, plots, model comparisons, and written interpretations.
+The project is organized as a Jupyter Notebook with experiments, numerical checks, plots, model comparisons, and written interpretations.
 
 ## Project highlights
 
@@ -46,7 +46,9 @@ The notebook also reports validation experiments, confusion matrices, per-class 
 ```text
 machine-learning-models-from-scratch/
 ├── notebooks/
-│   └── machine_learning_models_from_scratch.ipynb
+│   └── machine_learning_models_from_scratch.ipynb.gz
+├── scripts/
+│   └── extract_notebook.py
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -83,13 +85,21 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### 4. Open the notebook
+### 4. Extract and open the notebook
+
+The notebook is stored as a compressed file in the repository. Extract it with:
+
+```bash
+python scripts/extract_notebook.py
+```
+
+Then open it:
 
 ```bash
 jupyter notebook notebooks/machine_learning_models_from_scratch.ipynb
 ```
 
-Run the cells from top to bottom. The datasets are loaded directly through `sklearn.datasets`.
+The saved cell outputs are cleared in the repository copy to keep it lightweight; run the cells from top to bottom to reproduce the results and plots. The datasets are loaded directly through `sklearn.datasets`.
 
 ## Technologies
 
