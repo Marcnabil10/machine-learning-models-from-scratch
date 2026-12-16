@@ -2,7 +2,7 @@
 
 A hands-on supervised machine-learning project covering regression and classification. Core algorithms are implemented with **NumPy**, then selected results are validated against **scikit-learn**.
 
-The project is organized as a Jupyter Notebook with experiments, numerical checks, plots, model comparisons, and written interpretations.
+The repository contains two Jupyter Notebooks with from-scratch implementations, experiments, numerical checks, plots, model comparisons, and written interpretations.
 
 ## Project highlights
 
@@ -14,9 +14,33 @@ The project is organized as a Jupyter Notebook with experiments, numerical check
 - **Support vector machines:** linear hinge-loss optimization, multiclass hinge loss, kernel comparisons, C/γ tuning, cross-validation, and a simplified SMO implementation.
 - **Framework comparisons:** checks against scikit-learn implementations to validate selected weights, objectives, and predictions.
 
-## Datasets
+## Assignment 3 — Classical Machine Learning & Neural Networks
 
-All four datasets are included with scikit-learn, so no manual dataset download is required.
+The second notebook expands the project beyond regression and SVMs into decision trees, probabilistic classification, neural networks, ensemble learning, and convolutional neural networks.
+
+| Part | Topics |
+|---|---|
+| A | Decision Trees, Entropy, Information Gain, pruning/complexity and feature importance |
+| B | Categorical Naive Bayes on the Adult dataset |
+| C | Neural Networks on MNIST, training and hyperparameter experiments |
+| D | Custom Random Forest (Bagging) and AdaBoost (Boosting) |
+| E | Convolutional Neural Networks (CNN) and comparison with a fully connected model |
+
+The notebook includes data exploration, preprocessing, train/validation/test evaluation, confusion matrices, learning curves, and theoretical discussion.
+
+### Assignment 3 datasets
+
+- **Mushroom:** provide `agaricus-lepiota.data` in `data/` or `Part_A/data/`.
+- **Titanic:** provide Kaggle's `train.csv` in the repository root.
+- **Adult:** downloaded automatically from the UCI repository if local copies are not found.
+- **MNIST:** downloaded automatically by `torchvision`.
+- **Part E results:** `part_e_results.csv` is generated when the notebook runs.
+
+See [data/README.md](data/README.md) for dataset setup.
+
+## Assignment 2 datasets
+
+All four Assignment 2 datasets are included with scikit-learn, so no manual dataset download is required.
 
 | Dataset | Samples | Features | Task |
 |---|---:|---:|---|
@@ -46,7 +70,10 @@ The notebook also reports validation experiments, confusion matrices, per-class 
 ```text
 machine-learning-models-from-scratch/
 ├── notebooks/
-│   └── machine_learning_models_from_scratch.ipynb.gz
+│   ├── machine_learning_models_from_scratch.ipynb.gz
+│   └── assignment3_classical_ml_and_neural_networks.ipynb
+├── data/
+│   └── README.md
 ├── scripts/
 │   └── extract_notebook.py
 ├── .gitignore
@@ -85,21 +112,22 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### 4. Extract and open the notebook
+### 4. Open the notebooks
 
-The notebook is stored as a compressed file in the repository. Extract it with:
+To extract and open the Assignment 2 notebook:
 
 ```bash
 python scripts/extract_notebook.py
-```
-
-Then open it:
-
-```bash
 jupyter notebook notebooks/machine_learning_models_from_scratch.ipynb
 ```
 
-The saved cell outputs are cleared in the repository copy to keep it lightweight; run the cells from top to bottom to reproduce the results and plots. The datasets are loaded directly through `sklearn.datasets`.
+To open Assignment 3:
+
+```bash
+jupyter notebook notebooks/assignment3_classical_ml_and_neural_networks.ipynb
+```
+
+For Assignment 3, download the Mushroom and Titanic files described in `data/README.md`. Adult and MNIST are downloaded by the notebook when needed. Run notebook cells from top to bottom.
 
 ## Technologies
 
@@ -109,6 +137,7 @@ The saved cell outputs are cleared in the repository copy to keep it lightweight
 - Matplotlib
 - scikit-learn
 - Jupyter Notebook
+- PyTorch and torchvision (Assignment 3)
 
 ## Notes and limitations
 
